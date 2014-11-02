@@ -8,10 +8,10 @@ Based on the advice from [this StackOverflow response](http://stackoverflow.com/
 
 1. In the View Controllers, set the autoResizing mask of Views in the viewDidLoad method:
 
-    override func viewDidLoad() {
+        override func viewDidLoad() {
         
-        super.viewDidLoad()
-        title = "Settings"
-        tableView.autoresizingMask = .FlexibleHeight | .FlexibleWidth
+            super.viewDidLoad()
+            title = "Settings"
+            tableView.autoresizingMask = .FlexibleHeight | .FlexibleWidth
         
-    }
+        }
