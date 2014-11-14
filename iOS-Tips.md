@@ -4,4 +4,4 @@
 1. [Custom Table Cell Setup](iOS Custom Table Cell Setup)
 1. [Google+ Login](iOS Google Plus Login)
 1. [FB Login](iOS FB Login)
-1. [Ad Incorporation][iOS Ad Incorporation]
+1. [Ad Incorporation](iOS Ad Incorporation)
