@@ -1,6 +1,6 @@
 This tip is based on a solution at [StackOverflow](http://stackoverflow.com/a/24147830).
 
-The solution is primarily about creating singletons. Add to that closure based instantiation and we have class level constants. Sample code that highlights the technique:
+That solution is primarily about creating singletons. Add to that closure based instantiation and we have class level constants. Sample code that highlights the technique:
 
     struct Static {
         static var dateFormatter: NSDateFormatter = {() -> NSDateFormatter in
@@ -15,6 +15,10 @@ The solution is primarily about creating singletons. Add to that closure based i
 
         static var contentFont: UIFont = UIFont.systemFontOfSize(18.0)
     }
+
+Once declared as above, the constants can be invoked like so:
+
+    Static.dateFormatter.stringFromDate(NSDate(timeIntervalSince1970: startDate!)) as String!
 
 Current technique relies on declaring the enclosing struct within the function where the constant will be used. Need to work out a solution for scenarios where:
 
