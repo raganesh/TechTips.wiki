@@ -15,3 +15,8 @@ Based on the advice from [this StackOverflow response](http://stackoverflow.com/
             tableView.autoresizingMask = .FlexibleHeight | .FlexibleWidth
         
         }
+
+Locating simulator data (Xcode 6):
+
+1. Working directory for simulator is ~/Library/Developer/CoreSimulator/Devices. Sort content by "Date Modified" to get last simulator used.
+1. Within the simulator, Application data can be found at data/Containers/Data/Application/ and Application binaries at data/Containers/Bundle/Application/
