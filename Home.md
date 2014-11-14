@@ -1,3 +1,5 @@
+Technical tips for future reference.
+ 
 1. [iOS](iOS Tips)
 1. [Android](Android Tips)
 1. [GAE Backend](GAE Backend Tips)
