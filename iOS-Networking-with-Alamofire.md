@@ -1,0 +1,3 @@
+A couple of good tutorials, [beginner](http://www.raywenderlich.com/85080/beginning-alamofire-tutorial) & [intermediate](http://www.raywenderlich.com/87595/intermediate-alamofire-tutorial) respectively, are available at Ray Wenderlich's tutorials website.
+
+Apart from teaching the ropes on Alamofire itself, the tutorials have several tips on Swift language features such as closures, generics, functions in enums etc.
