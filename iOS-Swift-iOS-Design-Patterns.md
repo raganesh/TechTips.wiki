@@ -2,4 +2,4 @@ Informative tutorials on Ray Wenderlich's site on iOS design patterns for Swift 
 
 Some specific tips on [Class level constants instantiation](iOS Swift Class Level Constants Instantiation)
 
-[This](http://www.juliusparishy.com/articles/2014/11/14/swift-optionals-for-the-objective-c-developer) is a very good article on Swift Options - background, why, intricacies and nuances.
+[This is a very good article on Swift Options](http://www.juliusparishy.com/articles/2014/11/14/swift-optionals-for-the-objective-c-developer) - background, why, intricacies and nuances.
