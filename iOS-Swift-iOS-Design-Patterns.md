@@ -3,3 +3,5 @@ Informative tutorials on Ray Wenderlich's site on iOS design patterns for Swift 
 Some specific tips on [Class level constants instantiation](iOS Swift Class Level Constants Instantiation)
 
 [This is a very good article on Swift Options](http://www.juliusparishy.com/articles/2014/11/14/swift-optionals-for-the-objective-c-developer) - background, why, intricacies and nuances.
+
+[Swift Operator Overloading](http://www.codingexplorer.com/swift-operator-overloading/) and [Custom Operators](http://www.codingexplorer.com/custom-operators-swift/) give a good overview.
