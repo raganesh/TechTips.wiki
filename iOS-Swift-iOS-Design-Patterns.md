@@ -4,4 +4,4 @@ Some specific tips on [Class level constants instantiation](iOS Swift Class Leve
 
 [This is a very good article on Swift Options](http://www.juliusparishy.com/articles/2014/11/14/swift-optionals-for-the-objective-c-developer) - background, why, intricacies and nuances.
 
-[Swift Operator Overloading](http://www.codingexplorer.com/swift-operator-overloading/) and [Custom Operators](http://www.codingexplorer.com/custom-operators-swift/) give a good overview.
+[Swift Operator Overloading](http://www.codingexplorer.com/swift-operator-overloading/) and [Custom Operators](http://www.codingexplorer.com/custom-operators-swift/) give a good overview of the respective features.
