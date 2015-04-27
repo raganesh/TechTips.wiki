@@ -6,3 +6,5 @@
 1. [Google+ Login](iOS Google Plus Login)
 1. [FB Login](iOS FB Login)
 1. [Ad Incorporation](iOS Ad Incorporation)
+1. [Smart App Banners](Smart App Banners)
+1. [Affiliate Program](Affiliate Program)
