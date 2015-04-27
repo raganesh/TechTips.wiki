@@ -1,0 +1,1 @@
+Why should you enroll in the iTunes Affiliate program: a [great piece](http://awkwardhare.com/post/117029547150/use-the-itunes-affiliate-program-its-worth-it) by Greg Pierce.
