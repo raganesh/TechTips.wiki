@@ -3,6 +3,5 @@
 1. [Swift: Using Objective-C Libraries](iOS Swift Using Objective-C Libraries)
 1. [Custom Table Cell Setup](iOS Custom Table Cell Setup)
 1. [Networking with Alamofire](iOS Swift Networking with Alamofire)
-1. [Google+ Login](iOS Google Plus Login)
-1. [FB Login](iOS FB Login)
+1. [Authentication & Social](Authentication Social)
 1. [Advertising & Monetization](Advertising Monetization)
