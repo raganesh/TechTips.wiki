@@ -9,6 +9,6 @@ A good series on OAuth use is available on the Apigee blog:
 
 Library options:
 
-1. [OAuth Authorization as a Service (preferred)](https://github.com/OAuth-Apis/apis)
+1. [OAuth Authorization as a Service](https://github.com/OAuth-Apis/apis)
 1. [Apache Oltu](http://oltu.apache.org/)
 1. [Spring OAuth](https://github.com/spring-projects/spring-security-oauth)
