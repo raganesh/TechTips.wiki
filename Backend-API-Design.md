@@ -1,3 +1,3 @@
 Good principles discussed at [Vinay Sahni's Blog](http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api) and as a series in [Apigee Blog](https://blog.apigee.com/detail/api_design_are_you_a_rest-afarian_or_a_rest_pragmatist/)
 
-Taking a leaf out of Google GData API, the following [HTTP response codes](http://en.wikipedia.org/wiki/List_of_HTTP_status_codes) will be used: 200, 201, 304, 400, 401, 403, 404, 409, 410 & 500
+Taking a leaf out of Google GData API, the following [HTTP response codes](http://en.wikipedia.org/wiki/List_of_HTTP_status_codes) will be used: 200, 201, 304, 400, 401, 403, 404, 409, 410 & 500. Maybe even avoid 409 & 410 (just use 400 instead).
