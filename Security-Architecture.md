@@ -6,3 +6,9 @@ A good series on OAuth use is available on the Apigee blog:
 1. [For server-to-server APIs?](https://blog.apigee.com/detail/oauth_for_server-to-server_apis)
 1. [Is it worth the effort?](https://blog.apigee.com/detail/oauth_is_it_worth_the_effort)
 1. [Implementing OAuth 2.0](https://blog.apigee.com/detail/oauth_implementing_oauth_2.0)
+
+Library options:
+
+1. [OAuth Authorization as a Service (preferred)](https://github.com/OAuth-Apis/apis)
+1. [Apache Oltu](http://oltu.apache.org/)
+1. [Spring OAuth](https://github.com/spring-projects/spring-security-oauth)
