@@ -1,0 +1,8 @@
+A good series on OAuth use is available on the Apigee blog:
+
+1. [The valet key metaphor](https://blog.apigee.com/detail/oauth_the_valet_key_metaphor)
+1. [Flow for mobile apps](https://blog.apigee.com/detail/oauth_flow_for_mobile_apps)
+1. [Why it's good for API providers](https://blog.apigee.com/detail/oauth_why_its_good_for_api_providers)
+1. [For server-to-server APIs?](https://blog.apigee.com/detail/oauth_for_server-to-server_apis)
+1. [Is it worth the effort?](https://blog.apigee.com/detail/oauth_is_it_worth_the_effort)
+1. [Implementing OAuth 2.0](https://blog.apigee.com/detail/oauth_implementing_oauth_2.0)
