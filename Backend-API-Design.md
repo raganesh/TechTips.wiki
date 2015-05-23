@@ -1,6 +1,7 @@
 Good principles discussed at [Vinay Sahni's Blog](http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api).
 
 There is an excellent series in [Apigee Blog](https://blog.apigee.com/detail/api_design_are_you_a_rest-afarian_or_a_rest_pragmatist/) about ReSTful API Design:
+
 1. [nouns are good, verbs are bad](https://blog.apigee.com/detail/restful_api_design_nouns_are_good_verbs_are_bad/)
 1. [plural nouns and concrete names](https://blog.apigee.com/detail/restful_api_design_plural_nouns_and_concrete_names/)
 1. [simplify associations, sweep complexities under the HTTP?](https://blog.apigee.com/detail/simplify_associations_sweep_complexities_under_the_http/)
