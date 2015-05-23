@@ -1,0 +1,1 @@
+Good principles discussed at [Vinay Sahni's Blog](http://www.vinaysahni.com/best-practices-for-a-pragmatic-restful-api#json-responses) and as a series in [Apigee Blog](https://blog.apigee.com/detail/api_design_are_you_a_rest-afarian_or_a_rest_pragmatist/)
