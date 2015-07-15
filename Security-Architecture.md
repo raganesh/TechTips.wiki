@@ -14,4 +14,5 @@ Library options:
 1. [Spring OAuth](https://github.com/spring-projects/spring-security-oauth)
 
 Sample code:
+
 1. [OAuth2 Provider using Spring Security](https://github.com/iainporter/oauth2-provider)
