@@ -16,3 +16,4 @@ Library options:
 Sample code:
 
 1. [OAuth2 Provider using Spring Security](https://github.com/iainporter/oauth2-provider)
+1. [OAuth2 iOS client using UIWebView](http://www.raywenderlich.com/99431/oauth-2-with-swift-tutorial)
