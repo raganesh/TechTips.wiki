@@ -5,4 +5,5 @@
 1. [Logging*](Logging)
 1. [Authentication & Social](Authentication Social)
 1. [Keychain Access*](Keychain Access)
+1. [Version Migration*](Version Migration)
 1. [Advertising & Monetization](Advertising Monetization)
