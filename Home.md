@@ -1,5 +1,6 @@
 Technical tips for future reference.
  
+1. [Configuration Management](Configuration Management)
 1. [iOS](iOS Tips)
 1. [Android](Android Tips)
 1. [Backend API Design](Backend API Design)
