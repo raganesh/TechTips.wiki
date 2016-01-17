@@ -1,0 +1,3 @@
+[StackOverflow question](http://stackoverflow.com/questions/24788871/how-should-oauth-access-tokens-from-external-providers-be-saved-in-a-parse-user); one of the [responses](https://parse.com/tutorials/adding-third-party-authentication-to-your-web-app) addresses that exact question for a web client context.
+
+If FB or Twitter were used for authentication, things may be simpler with built-in support by Parse.
