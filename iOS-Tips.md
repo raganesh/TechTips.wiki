@@ -2,6 +2,7 @@
 1. [Swift Language Tips](Swift Language Tips)
 1. [Custom Table Cell Setup](iOS Custom Table Cell Setup)
 1. [Networking with Alamofire](iOS Swift Networking with Alamofire)
+1. [Core Data*](iOS Core Data)
 1. [Logging*](Logging)
 1. [Authentication & Social](Authentication Social)
 1. [Keychain Access*](Keychain Access)
