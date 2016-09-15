@@ -31,3 +31,5 @@ Then copy the contents of the two pem files and paste them into the App Engine s
 `sudo cat ~/ssl-keys/live/api.tavanai.net/cert.pem` 
 
 `sudo cat ~/privkey_fixed.pem`
+
+Choose the _Custom domains_ with which the certificate is to be used.
