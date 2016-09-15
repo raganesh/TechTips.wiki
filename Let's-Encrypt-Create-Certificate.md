@@ -16,7 +16,7 @@ The final prompt will appear like something this:
 
 `g0b-ZNXmzHY1JvuYE05bKyEIt3wFzXEyyg8rxLQriAk.RydCvE2f89vgpn6rTbJCCQLHIMUshmCD92VdfijQCaw`
 
-Configure a service running at http://api.tavanai.net to listen for the URL path `.well-known/acme-challenge/g0b-ZNXmzHY1JvuYE05bKyEIt3wFzXEyyg8rxLQriAk` and respond with `g0b-ZNXmzHY1JvuYE05bKyEIt3wFzXEyyg8rxLQriAk.RydCvE2f89vgpn6rTbJCCQLHIMUshmCD92VdfijQCaw`.
+Configure a service running at `http://api.tavanai.net` to listen for the URL path `.well-known/acme-challenge/g0b-ZNXmzHY1JvuYE05bKyEIt3wFzXEyyg8rxLQriAk` and respond with `g0b-ZNXmzHY1JvuYE05bKyEIt3wFzXEyyg8rxLQriAk.RydCvE2f89vgpn6rTbJCCQLHIMUshmCD92VdfijQCaw`.
 
 Deploy the service, ensure it is running and continue with the final prompt.
 
