@@ -9,3 +9,8 @@ Change port numbers if a conflict is reported.
 Provide appropriate responses to the prompts.
 
 If the URL specified was `api.tavanai.net`, the certificates will be downloaded to the folder `~/ssl-keys/live/api.tavanai.net/`
+
+Before upload to App Engine, convert the private key to a compatible format by issuing the following command:
+
+`sudo openssl rsa -inform pem -in ~/ssl-keys/live/api.tavanai.net/privkey.pem -outform pem > ~/privkey_fixed.pem`
+
