@@ -8,7 +8,7 @@ Use the [Google Cloud Shell](https://cloud.google.com/cloud-shell/docs/) to exec
 
 Change port numbers if a conflict is reported. Provide appropriate responses to the prompts.
 
-The final prompt will appear like this:
+The final prompt will appear like something this:
 
 `Make sure your web server displays the following content at`
 
@@ -16,7 +16,9 @@ The final prompt will appear like this:
 
 `g0b-ZNXmzHY1JvuYE05bKyEIt3wFzXEyyg8rxLQriAk.RydCvE2f89vgpn6rTbJCCQLHIMUshmCD92VdfijQCaw`
 
-Configure a service running at http://api.tavanai.net
+Configure a service running at http://api.tavanai.net to listen for the URL path `.well-known/acme-challenge/g0b-ZNXmzHY1JvuYE05bKyEIt3wFzXEyyg8rxLQriAk` and respond with `g0b-ZNXmzHY1JvuYE05bKyEIt3wFzXEyyg8rxLQriAk.RydCvE2f89vgpn6rTbJCCQLHIMUshmCD92VdfijQCaw`.
+
+Deploy the service, ensure it is running and continue with the final prompt.
 
 The certificates will be downloaded to the folder `~/ssl-keys/live/api.tavanai.net/`
 
