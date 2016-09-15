@@ -8,3 +8,4 @@ Change port numbers if a conflict is reported.
 
 Provide appropriate responses to the prompts.
 
+If the URL specified was `api.tavanai.net`, the certificates will be downloaded to the folder `~/ssl-keys/live/api.tavanai.net/
