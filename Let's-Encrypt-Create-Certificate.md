@@ -17,4 +17,5 @@ Before upload to App Engine, convert the private key to a compatible format by i
 Then copy the contents of the two pem files and paste them into the App Engine settings for SSL certificates:
 
 `sudo cat ~/ssl-keys/live/api.tavanai.net/cert.pem` 
+
 `sudo cat ~/privkey_fixed.pem`
